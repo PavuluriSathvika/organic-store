@@ -1,0 +1,54 @@
+.navbar-brand{
+    width:10%;
+}
+.navbar{
+    background-color:rgb(16, 150, 16);
+    border:1px solid red;
+}
+.nav-item .nav-link{
+    color:white;
+    font-weight:500;
+    font-size: medium;
+}
+.fa-bars{
+    color:white;
+}
+#home{
+    background-image:url('https://tse4.mm.bing.net/th/id/OIP.D6WN_RdrcYiUO0tK50lRRAHaGK?pid=Api&P=0&h=220');
+    width:98vw;
+    height:70vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.aboutcontent{
+    padding:1%;
+}
+.aboutcontent h1{
+    color:red;
+}
+.aboutcontent p{
+    line-height: 35px;
+}
+.d-block{
+    aspect-ratio: 3/1;
+}
+.fruit{
+    width:70%;
+    aspect-ratio: 3/3;
+}
+.input-group .input-group-text{
+   background-color: blue;
+   color:white;
+   font-weight: bold;
+   border-radius: 10px;
+}
+.links h5{
+  text-decoration: 1px solid underline black;
+}
+.footer{
+    background-color:blanchedalmond;
+    padding:2%;
+}
+.icons .fa-brands{
+    color:white;
+}
